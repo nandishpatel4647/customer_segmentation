@@ -9,9 +9,6 @@ Group e-commerce customers into meaningful segments so marketing can send **targ
 
 Only UK customers are used. After removing null CustomerIDs, returns/cancellations and zero-price rows: **725,250 transactions, 5,350 customers**. The dataset is not stored in this repo (45 MB).
 
-## Video
-**Video walkthrough:** _paste your Google Drive / YouTube (unlisted) link here_
-
 ## Results at a glance
 | Algorithm | Hyper-parameters | Clusters | Silhouette ↑ | Davies-Bouldin ↓ | Calinski-Harabasz ↑ | Noise |
 |---|---|---|---|---|---|---|
